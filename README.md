@@ -2,6 +2,8 @@
 
 Run teams of AI agents, and see and steer what they do. Your workflows are a small railway: every agent drives its own engine, every step is a station, and a signal stops the train when a person has to decide. What the trains do is what the agents do.
 
+**[Try the live demo](https://jay2707.github.io/signalbox/)**. It runs entirely in your browser with simulated agents and saves nothing.
+
 It runs on your machine: one Node process, one SQLite file, no build step.
 
 ## Start
@@ -88,7 +90,7 @@ public/world/     The railway (three.js): every model is built in code, there ar
 npm test
 ```
 
-`./build-demo.sh` puts a version that runs entirely in the browser into `demo/`, for any static host.
+`./build-demo.sh` puts a version that runs entirely in the browser into `demo/`, for any static host. The live demo is that folder on the `gh-pages` branch; it does not update by itself.
 
 ## Licence
 
