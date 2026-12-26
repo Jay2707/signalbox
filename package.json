@@ -1,0 +1,21 @@
+{
+  "name": "signalbox",
+  "version": "1.0.0",
+  "description": "Design, run and supervise teams of AI agents",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "htm": "^3.1.1",
+    "three": "^0.188.0"
+  }
+}
