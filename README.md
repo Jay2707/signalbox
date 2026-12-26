@@ -89,3 +89,7 @@ npm test
 ```
 
 `./build-demo.sh` puts a version that runs entirely in the browser into `demo/`, for any static host.
+
+## Licence
+
+[MIT](LICENSE). The Sofia Sans fonts in `public/fonts` have their own licence, the [SIL Open Font License](public/fonts/OFL.txt).
